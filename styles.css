@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Nerd Font Icons";
+  src: url("/SymbolsNerdFont-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 html {
 
   background: #000000 url("Content/newback.png");
@@ -77,7 +85,7 @@ a:hover {
   color: lightblue;
 }
 
-#main .buttondiv {
+.main .buttondiv {
 position: absolute;
 bottom:3px;
 min-width:100%;
@@ -135,7 +143,7 @@ font-size: 40px;
 font-weight: bold;
 letter-spacing: 0.17em;
 }
-#sidebartitle {
+.sidebartitle {
 color: rgba(79, 202, 255, 0.8);
 text-shadow: 0 0 15px rgba(79, 202, 255, 0.7),
 0 0 10px rgba(79, 202, 255, 0.7);
@@ -160,7 +168,7 @@ text-shadow: 0 0 15px rgba(79, 202, 255, 0.7),
   padding-bottom: 3px;
 }
 
-#main {
+.main {
   border: 3px solid white;
   background-color: rgba(200,200,200,0.3);
   padding-bottom: 20px;
@@ -168,57 +176,33 @@ text-shadow: 0 0 15px rgba(79, 202, 255, 0.7),
   padding-left: 20px;
 }
 
-.pages {
+.sidebar div {
   position: relative;
   top: 27px;
   text-align: right;
-  text-wrap: nowrap;
-  width: 1.5in;
-  background-color: gray;
+  width: 1.8in;
+  background-color: #4C6398;
+  border: 3px solid #55cfff;
+  padding-bottom: 5px;
 }
 
-.pages a {
-  padding-right: 5px;
+.sidebar a {
+  font-family: "Nerd Font Icons", Arial, sans-serif;
+  padding-right: 10px;
   margin-left: -15px;
-  border-right: 2px solid #55cfff;
+  text-wrap: nowrap;
+  text-decoration: none;
+  /*border-right: 2px solid #55cfff;*/
 }
 
-.pages a:hover {
-  padding-right: 5px;
+.sidebar a:hover {
   border-right: 2px solid lightblue;
 }
 
-.pages h4 {
-  margin-bottom: -12px;
+.sidebar h4 {
+  margin-bottom: 0px;
   text-align: center;
-  margin-top: -22px;
-  background-color: #55cfff;
-}
-
-.links {
-  position: relative;
-  top: 27px;
-  text-align: right;
-  width: 1.5in;
-  background-color: gray;
-}
-
-.links a {
-  padding-right: 5px;
-  margin-left: -15px;
-  text-wrap: nowrap;
-  border-right: 2px solid #55cfff;
-}
-
-.links a:hover {
-  padding-right: 5px;
-  border-right: 2px solid lightblue;
-}
-
-.links h4 {
-  margin-bottom: -12px;
-  text-align: center;
-  margin-top: -22px;
+  margin-top: 0px;
   background-color: #55cfff;
 }
 
@@ -304,10 +288,21 @@ div.desc {
 */
 }
 
+#mobiletext {
+  display: none;
+}
+
 @media only screen and (max-width: 1300px) {
   .sidebar-left,
   .sidebar {
     display: none;
+  }
+  #mobiletext {
+    display: unset;
+    color: red;
+    background-color: black;
+    padding: 4px;
+    font-weight: bold;
   }
   .center2 {
     width: 95vw;
@@ -324,7 +319,7 @@ div.desc {
 }
 
 @media only screen and (max-width: 1000px) {
-  #main {
+  .main {
   padding: 2px;
   }
 }
